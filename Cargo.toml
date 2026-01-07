@@ -1,0 +1,14 @@
+[package]
+name = "bayering"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+fjall = "1.5.0"
+image = { version = "0.25.2", default-features = false, features = ["jpeg"] }
+kamadak-exif = "0.5.5"
+nalgebra = "0.33.0"
+rawloader = "0.37.1"
+threadpool = "1.8.1"
+time = "0.3.36"
+walkdir = "2.5.0"
